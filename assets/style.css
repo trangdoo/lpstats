@@ -1,0 +1,5 @@
+/* Simple styles for LP Stats Addon */
+.lp-stats-widget ul { list-style: none; padding: 0; margin: 0; }
+.lp-stats-widget li { margin: 6px 0; }
+.lp-stats-shortcode { background: #f9f9f9; padding: 10px; border: 1px solid #eee; }
+.lp-stats-shortcode p { margin: 4px 0; }
